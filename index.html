@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Politique de confidentialité — Wordlix</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 820px; margin: 0 auto; padding: 2rem 1.25rem; line-height: 1.65;
+    color: #1a1a1a; background: #fff;
+  }
+  @media (prefers-color-scheme: dark) { body { color:#e6e6e6; background:#111; } a{color:#6ab0ff;} }
+  h1 { font-size: 1.9rem; margin-bottom: .2rem; }
+  h2 { margin-top: 2rem; font-size: 1.25rem; border-bottom: 1px solid #8884; padding-bottom:.25rem;}
+  .meta { color:#888; font-size:.9rem; margin-bottom:2rem; }
+  ul { padding-left: 1.25rem; }
+  code { background:#8882; padding: 0 .3rem; border-radius:3px; }
+  .box { border:1px solid #8884; padding:1rem 1.25rem; border-radius:8px; background:#8881; margin:1rem 0;}
+</style>
+</head>
+<body>
+<h1>Politique de confidentialité — Wordlix</h1>
+<p class="meta">Dernière mise à jour : 21 avril 2026</p>
+
+<p>Cette politique de confidentialité décrit comment l'application mobile <strong>Wordlix</strong> (« l'application », « nous ») collecte, utilise et protège vos informations lorsque vous utilisez notre service. En utilisant Wordlix, vous acceptez les pratiques décrites ci-dessous.</p>
+
+<h2>1. Responsable du traitement</h2>
+<p>
+  Éditeur : Cubizolle Cédric<br />
+  Contact : <a href="mailto:aynasocialapp@gmail.com">aynasocialapp@gmail.com</a><br />
+  Nom du package Android : <code>com.wordlix.app</code>
+</p>
+
+<h2>2. Données que nous collectons</h2>
+
+<h3>2.1 Compte et authentification</h3>
+<ul>
+  <li><strong>Adresse e-mail, nom, photo de profil et identifiant Google</strong> lorsque vous vous connectez avec Google Sign-In ou Firebase Authentication.</li>
+  <li><strong>UID Firebase</strong> permettant d'associer vos contenus à votre compte.</li>
+</ul>
+
+<h3>2.2 Contenu généré par l'utilisateur</h3>
+<ul>
+  <li><strong>Textes, prompts et résultats de génération IA</strong> sauvegardés localement sur votre appareil.</li>
+  <li><strong>Images de documents scannés</strong> via la caméra (OCR). Les images sont traitées pour en extraire le texte ; elles ne quittent pas votre appareil sauf si un service d'OCR distant est explicitement utilisé.</li>
+</ul>
+
+<h3>2.3 Autorisations Android utilisées</h3>
+<ul>
+  <li><code>CAMERA</code> — pour scanner des documents et extraire leur texte. Aucune image n'est envoyée à nos serveurs sans action explicite de votre part.</li>
+  <li><code>READ_EXTERNAL_STORAGE</code> / <code>READ_MEDIA_IMAGES</code> — pour importer des images depuis votre galerie.</li>
+  <li><code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code> — pour l'authentification, la génération IA, les achats intégrés et les publicités.</li>
+  <li><code>com.android.vending.BILLING</code> — pour les abonnements et achats intégrés Google Play.</li>
+  <li><code>AD_ID</code> — identifiant publicitaire Google utilisé par AdMob (peut être désactivé dans les paramètres Android).</li>
+</ul>
+
+<h3>2.4 Données techniques</h3>
+<ul>
+  <li>Version de l'application, modèle d'appareil, version Android, langue, plantages (via Firebase Crashlytics si activé).</li>
+  <li>Identifiants Firebase App Check / Play Integrity pour prévenir la fraude.</li>
+</ul>
+
+<h2>3. Services tiers</h2>
+<p>Wordlix utilise les services suivants qui peuvent traiter des données :</p>
+<ul>
+  <li><strong>Google Firebase</strong> (Authentication, App Check, Crashlytics) — <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Politique</a></li>
+  <li><strong>Google Sign-In</strong> — <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Politique Google</a></li>
+  <li><strong>Google AdMob</strong> (publicités) — <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Politique publicitaire</a></li>
+  <li><strong>Google Play Billing</strong> (achats intégrés et abonnements)</li>
+  <li><strong>Fournisseurs d'IA générative</strong> (OpenAI, Anthropic ou équivalents) — les prompts que vous envoyez sont transmis au fournisseur pour générer une réponse. Aucun entraînement de modèle n'est effectué sur vos données lorsque l'API est utilisée.</li>
+</ul>
+
+<h2>4. Publicités et identifiants publicitaires</h2>
+<p>L'application peut afficher des publicités via Google AdMob. AdMob peut utiliser un identifiant publicitaire pour personnaliser les annonces. Vous pouvez réinitialiser ou désactiver cet identifiant dans les <strong>Paramètres Android → Confidentialité → Publicités</strong>. Pour les utilisateurs de l'UE/UK/Suisse, un écran de consentement (UMP) est affiché au premier lancement.</p>
+
+<h2>5. Achats intégrés</h2>
+<p>Les abonnements et achats sont gérés par Google Play. Wordlix ne reçoit jamais vos informations de paiement. Seul un jeton de transaction anonymisé est transmis pour valider et débloquer les fonctionnalités premium.</p>
+
+<h2>6. Stockage et sécurité</h2>
+<ul>
+  <li>Les contenus générés et sauvegardés sont stockés <strong>localement</strong> sur votre appareil (AsyncStorage).</li>
+  <li>Les communications avec nos serveurs et services tiers sont chiffrées (HTTPS/TLS).</li>
+  <li>Firebase App Check protège l'accès à nos API contre les abus.</li>
+</ul>
+
+<h2>7. Enfants</h2>
+<p>Wordlix n'est pas destiné aux enfants de moins de 13 ans. Nous ne collectons pas sciemment de données personnelles d'enfants de moins de 13 ans.</p>
+
+<h2>8. Vos droits</h2>
+<p>Conformément au RGPD et aux lois applicables, vous disposez des droits suivants :</p>
+<ul>
+  <li>Accès, rectification, effacement de vos données</li>
+  <li>Portabilité des données</li>
+  <li>Opposition au traitement</li>
+  <li>Suppression de votre compte directement dans l'application : <em>Profil → Supprimer mon compte</em></li>
+</ul>
+<p>Pour exercer ces droits : <a href="mailto:aynasocialapp@gmail.com">aynasocialapp@gmail.com</a></p>
+
+<h2>9. Conservation</h2>
+<p>Les données de compte sont conservées tant que votre compte est actif. Après suppression, elles sont effacées sous 30 jours, sauf obligation légale contraire.</p>
+
+<h2>10. Transferts internationaux</h2>
+<p>Les données peuvent être traitées sur des serveurs situés hors de l'Espace économique européen (Google Cloud, serveurs de nos fournisseurs d'IA). Ces transferts sont encadrés par des clauses contractuelles types.</p>
+
+<h2>11. Modifications</h2>
+<p>Nous pouvons mettre à jour cette politique. La date en haut de page sera modifiée et les changements substantiels seront notifiés dans l'application.</p>
+
+<h2>12. Contact</h2>
+<div class="box">
+  <strong>Wordlix — Support confidentialité</strong><br />
+  Responsable : Cubizolle Cédric<br />
+  E-mail : <a href="mailto:aynasocialapp@gmail.com">aynasocialapp@gmail.com</a><br />
+  Pays : France
+</div>
+
+</body>
+</html>
